@@ -1,0 +1,421 @@
+{
+  "events": [
+    {
+      "date": "2026-12-04",
+      "name": "Kreuzwerk - University Party",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Klub Kneipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Klub Kneipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-11-17",
+      "name": "Klub Kneipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Sisyphos - Dampher",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-11-14",
+      "name": "Collective Loom - Aedes Bar",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-11-05",
+      "name": "Sssmile - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-10-27",
+      "name": "Klub Knipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-10-09",
+      "name": "#4 Aedes Groove Sessions",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-10-06",
+      "name": "Klub Knipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-09-29",
+      "name": "Klub Knipe",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-09-17",
+      "name": "Sssmile - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-09-12",
+      "name": "Kit Kat Club - CarneBall Bizarre",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-09-12",
+      "name": "Club Ost - Onyx & Whalien",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-08-18",
+      "name": "Klubknipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-08-09",
+      "name": "Klubknipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-07-31",
+      "name": "About Blank - Unterm Techno Liegt der Punk",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-07-31",
+      "name": "Aedes Bar Cafe - Groove Sessions 3",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-07-25",
+      "name": "About Blank - Lowkey Stars",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-07-24",
+      "name": "Der Weiße Hase - Female dj",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-07-14",
+      "name": "Klubkneipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-07-11",
+      "name": "Airbeat One Festival",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-06-25",
+      "name": "Fusion Festival - Lärz",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-06-13",
+      "name": "r:nøcturn - Der Weiße Hase",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-06-12",
+      "name": "SENSO NACHT - Sensorium",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-06-11",
+      "name": "Sssmile - Prisma Afther Symbiotikka",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-06-06",
+      "name": "Späti Rave - Lowkey Stars",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-06-05",
+      "name": "Alles Oder Nichts - Bohnengold",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-06-03",
+      "name": "Symbiotikka - KitKat Club",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-05-24",
+      "name": "Berg Werk - Ewerk Erlangen",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-05-23",
+      "name": "Temperamental - Erlangen",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-05-19",
+      "name": "Klub Kneipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-05-09",
+      "name": "Carneball Bizarre - KitKat",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-05-08",
+      "name": "Berlin Werbefrei - Tempelhofer Feld",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Berlin Rave Treptower Park",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-04-28",
+      "name": "Klub Kneipe - Prisma - All Night Long",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-04-24",
+      "name": "Aedes Bar Cafe - Groove Sessions 2",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-04-22",
+      "name": "Bohnengold",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-04-14",
+      "name": "Klub Kneipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-04-08",
+      "name": "Symbiotikka - Kitkat",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-04-02",
+      "name": "Aedes Bar Cafe - Groove Sessions 1",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Confluencia - M01",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-03-15",
+      "name": "Klub Kneipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-03-11",
+      "name": "Simbiotikka - KitKat",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-03-07",
+      "name": "Four Play - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-02-20",
+      "name": "Che Point - Mena Berlin",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-02-08",
+      "name": "Klub Kneipe - Prisma",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-01-31",
+      "name": "Cross Club Prague",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-01-30",
+      "name": "Kinky Fridays Prague",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-01-30",
+      "name": "Pulse 22 Prague",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-01-19",
+      "name": "LatinHouse & Bounce - Nachtvogel",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2025-12-30",
+      "name": "Sssmile Night Edition - Prisma b2b M.K.F",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2025-12-18",
+      "name": "Sssmile - Prisma Closing",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2025-12-06",
+      "name": "Day Rave Four Play - Prisma Closing",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2025-10-30",
+      "name": "Aperitivo & Amigos - Sisyfass Closing",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2025-10-11",
+      "name": "Oculto Bar Madrid All nigth long",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2025-09-11",
+      "name": "Sssmile - Prisma Afterhour Symbiotikka Kitkat Closing",
+      "venue": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2025-06-30",
+      "name": "Fusion Festival Stage \"Salon de Baile\" Closing",
+      "venue": "",
+      "image": "",
+      "link": ""
+    }
+  ],
+  "music": [],
+  "rider": [
+    {
+      "name": "3 × Pioneer CDJ",
+      "image": ""
+    },
+    {
+      "name": "1 × Pioneer DJM mixer",
+      "image": ""
+    }
+  ]
+}
