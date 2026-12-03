@@ -407,7 +407,16 @@
       "link": ""
     }
   ],
-  "music": [],
+  "music": [
+    {
+      "name": "DEBUT — Hard Love",
+      "group": "TECHNO",
+      "date": "2025-09-11",
+      "description": "Closing · Afterhour Simbiotikka · Sssmile – Prisma / KitKat Berlin",
+      "image": "",
+      "link": "https://soundcloud.com/domovnika/sssmile-prisma-kitkat-berlin"
+    }
+  ],
   "rider": [
     {
       "name": "3 × Pioneer CDJ",
