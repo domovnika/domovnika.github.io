@@ -508,5 +508,25 @@
       "name": "1 × Pioneer DJM mixer",
       "image": ""
     }
+  ],
+  "videos": [
+    {
+      "id": "97y98l_a-v4",
+      "group": "TECHNO",
+      "genre": "Bounce",
+      "link": "https://www.youtube.com/watch?v=97y98l_a-v4"
+    },
+    {
+      "id": "Vdoju5H74TI",
+      "group": "HOUSE",
+      "genre": "House",
+      "link": "https://www.youtube.com/watch?v=Vdoju5H74TI"
+    },
+    {
+      "id": "VMxNKA3vHmI",
+      "group": "TECHNO",
+      "genre": "Bounce",
+      "link": "https://www.youtube.com/watch?v=VMxNKA3vHmI"
+    }
   ]
 }
