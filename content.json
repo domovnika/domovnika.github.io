@@ -412,33 +412,46 @@
       "name": "DEBUT — Hard Love",
       "group": "TECHNO",
       "date": "2025-09-11",
-      "description": "Closing · Afterhour Simbiotikka · Sssmile – Prisma / KitKat Berlin",
+      "description": "DEBUT\n11.09.25 closing hard love\nAfterhour Simbiotikka",
       "image": "",
-      "link": "https://soundcloud.com/domovnika/sssmile-prisma-kitkat-berlin"
+      "link": "https://soundcloud.com/domovnika/sssmile-prisma-kitkat-berlin",
+      "titleVerified": false
     },
     {
-      "name": "DEBUT — Hard Love / Part 2",
+      "name": "BOUNCE Part2 Sssmile Prisma KitKat Berlin",
       "group": "TECHNO",
       "date": "2025-09-11",
-      "description": "Bounce · Closing · Afterhour Simbiotikka · Sssmile – Prisma / KitKat Berlin",
+      "description": "DEBUT\n11.09.25 closing hard love\nAfterhour Simbiotikka",
       "image": "",
-      "link": "https://soundcloud.com/domovnika/bounce-part2-sssmile-prisma-kitkat-berlin"
+      "link": "https://soundcloud.com/domovnika/bounce-part2-sssmile-prisma-kitkat-berlin",
+      "titleVerified": true
     },
     {
-      "name": "Beautiful All Night Long",
+      "name": "TECH HOUSE Oculto Bar Madrid",
       "group": "HOUSE",
       "date": "2025-10-11",
-      "description": "Tech House · Oculto Bar Madrid",
+      "description": "11.10.25 beautyfull all nigth long",
       "image": "",
-      "link": "https://soundcloud.com/domovnika/tech-house-oculto-bar-madrid"
+      "link": "https://soundcloud.com/domovnika/tech-house-oculto-bar-madrid",
+      "titleVerified": true
     },
     {
-      "name": "Hard Love — Closing",
+      "name": "HOUSE Day Rave Four Play",
+      "titleVerified": false,
+      "group": "HOUSE",
+      "date": "2025-12-06",
+      "description": "06.12.2025 Closing Four Play in Prisma KitKat Berlin",
+      "image": "",
+      "link": "https://soundcloud.com/domovnika/house-day-rave-four-play"
+    },
+    {
+      "name": "BOUNCE Sssmile Prisma KitKat Berlin",
       "group": "TECHNO",
       "date": "2025-12-18",
-      "description": "Bounce · Closing · Afterhour Simbiotikka · Sssmile – Prisma / KitKat Berlin",
+      "description": "18.12.25 closing hard love\nAfterhour Simbiotikka",
       "image": "",
-      "link": "https://soundcloud.com/domovnika/bounce-sssmile-prisma-kitkat"
+      "link": "https://soundcloud.com/domovnika/bounce-sssmile-prisma-kitkat",
+      "titleVerified": true
     }
   ],
   "rider": [
