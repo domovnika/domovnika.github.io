@@ -501,11 +501,18 @@
   ],
   "rider": [
     {
-      "name": "3 × Pioneer CDJ",
+      "name": "3 × Pioneer DJ CDJs",
+      "group": "CDJ-2000NXS2 or CDJ-3000",
       "image": ""
     },
     {
-      "name": "1 × Pioneer DJM mixer",
+      "name": "1 × Pioneer DJ mixer",
+      "group": "DJM-900NXS, DJM-900NXS2 or DJM-A9",
+      "image": ""
+    },
+    {
+      "name": "Alternative mixers — only if necessary",
+      "group": "Allen & Heath Xone:92 or Xone:96",
       "image": ""
     }
   ],
