@@ -410,7 +410,7 @@
   "music": [
     {
       "name": "DEBUT — Hard Love",
-      "group": "TECHNO",
+      "group": "HOUSE",
       "date": "2025-09-11",
       "description": "DEBUT\n11.09.25 closing hard love\nAfterhour Simbiotikka",
       "image": "",
@@ -424,7 +424,7 @@
       "description": "DEBUT\n11.09.25 closing hard love\nAfterhour Simbiotikka",
       "image": "",
       "link": "https://soundcloud.com/domovnika/bounce-part2-sssmile-prisma-kitkat-berlin",
-      "titleVerified": true
+      "titleVerified": false
     },
     {
       "name": "TECH HOUSE Oculto Bar Madrid",
@@ -433,7 +433,7 @@
       "description": "11.10.25 beautyfull all nigth long",
       "image": "",
       "link": "https://soundcloud.com/domovnika/tech-house-oculto-bar-madrid",
-      "titleVerified": true
+      "titleVerified": false
     },
     {
       "name": "HOUSE Day Rave Four Play",
@@ -451,7 +451,7 @@
       "description": "18.12.25 closing hard love\nAfterhour Simbiotikka",
       "image": "",
       "link": "https://soundcloud.com/domovnika/bounce-sssmile-prisma-kitkat",
-      "titleVerified": true
+      "titleVerified": false
     }
   ],
   "rider": [
