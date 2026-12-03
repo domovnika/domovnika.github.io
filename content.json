@@ -514,19 +514,29 @@
       "id": "97y98l_a-v4",
       "group": "TECHNO",
       "genre": "Bounce",
-      "link": "https://www.youtube.com/watch?v=97y98l_a-v4"
+      "link": "https://www.youtube.com/watch?v=97y98l_a-v4",
+      "name": "DOMOVNIKA | BOUNCE SET | BERLIN",
+      "channel": "Loom",
+      "titleVerified": true
     },
     {
       "id": "Vdoju5H74TI",
       "group": "HOUSE",
       "genre": "House",
-      "link": "https://www.youtube.com/watch?v=Vdoju5H74TI"
+      "link": "https://www.youtube.com/watch?v=Vdoju5H74TI",
+      "name": "DOMOVNIKA | HOUSE MUSIC SET | KitKatClub BERLIN",
+      "channel": "Loom",
+      "titleVerified": true,
+      "soundcloudLink": "https://soundcloud.com/domovnika/house-klub-kneipe-prisma"
     },
     {
       "id": "VMxNKA3vHmI",
       "group": "TECHNO",
       "genre": "Bounce",
-      "link": "https://www.youtube.com/watch?v=VMxNKA3vHmI"
+      "link": "https://www.youtube.com/watch?v=VMxNKA3vHmI",
+      "name": "DOMOVNIKA - ANTRAX 227",
+      "channel": "ANTRAX BLN",
+      "titleVerified": true
     }
   ]
 }
